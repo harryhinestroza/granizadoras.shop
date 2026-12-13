@@ -1,0 +1,51 @@
+/* Campaña temporal Navidad y Año Nuevo.
+   Se apaga sola: el script del <head> pone html.sin-navidad después del 6 de enero.
+   .xmas = solo se ve en campaña; .no-xmas = solo se ve fuera de campaña. */
+html.sin-navidad .xmas,html:not(.sin-navidad) .no-xmas{display:none!important}
+
+:root{--xmas-rojo:#b3122b;--xmas-rojo-2:#7d0c1e;--xmas-verde:#146b3a;--xmas-oro:#ffd166}
+
+.topbar.xmas{background:linear-gradient(90deg,var(--xmas-rojo-2),var(--xmas-rojo) 50%,var(--xmas-verde));color:#fff;font-weight:500}
+.topbar.xmas b{color:var(--xmas-oro)}
+
+.hero .tag.xmas-tag{background:var(--xmas-rojo);color:#fff;margin-left:.4rem}
+.hero-gift{margin-top:.6rem;font-family:Poppins;font-weight:600;font-size:1.15rem;color:var(--xmas-oro)}
+.launch.xmas{background:var(--xmas-rojo);color:#fff}
+
+/* Bloque principal de la promo */
+.xmas-promo{position:relative;overflow:hidden;border-radius:24px;padding:34px 38px;margin:-20px 0 30px;color:#fff;
+  background:radial-gradient(500px 220px at 90% 0,rgba(255,209,102,.25),transparent 70%),linear-gradient(135deg,var(--xmas-rojo-2),var(--xmas-rojo) 55%,#8f1124);
+  box-shadow:0 20px 40px -20px rgba(125,12,30,.7)}
+.xmas-promo::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background-image:radial-gradient(circle,#fff 1.4px,transparent 2px),radial-gradient(circle,#fff 1px,transparent 1.6px);
+  background-size:60px 60px,38px 38px;background-position:0 0,19px 25px;animation:nieve 14s linear infinite}
+@keyframes nieve{to{background-position:0 600px,19px 405px}}
+@media (prefers-reduced-motion:reduce){.xmas-promo::before{animation:none}}
+.xmas-promo>*{position:relative}
+.xmas-promo .kicker{display:inline-block;background:var(--xmas-oro);color:var(--xmas-rojo-2);font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .75rem;border-radius:999px}
+.xmas-promo h2{color:#fff;font-size:clamp(1.7rem,4vw,2.6rem);margin:.6rem 0 .5rem}
+.xmas-promo h2 span{color:var(--xmas-oro)}
+.xmas-promo p{color:#fde7ea;font-size:1.05rem;max-width:720px}
+.xmas-promo .ocasiones{display:flex;flex-wrap:wrap;gap:8px;margin:1rem 0 1.2rem}
+.xmas-promo .ocasiones span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.3rem .8rem;font-size:.88rem;font-weight:600}
+.xmas-promo .fila{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.xmas-promo .btn-regalo{background:var(--xmas-oro);color:var(--xmas-rojo-2)}
+.xmas-promo .btn-ghost{color:#fff}
+.xmas-promo .cuenta{margin-top:1rem;font-size:.95rem;color:#fff}
+.xmas-promo .cuenta b{color:var(--xmas-oro);font-family:Poppins;font-size:1.2rem}
+.xmas-promo .deco{position:absolute;right:26px;top:18px;font-size:3.2rem;line-height:1;opacity:.9}
+@media (max-width:560px){.xmas-promo{padding:26px 20px}.xmas-promo .deco{font-size:2.2rem;right:14px;top:12px}}
+
+/* Paquetes y tarjetas: franja de bastón de caramelo y mensaje de promo */
+html:not(.sin-navidad) .plan::after,html:not(.sin-navidad) .card::after{content:"";position:absolute;left:0;right:0;top:0;height:9px;border-radius:16px 16px 0 0;
+  background:repeating-linear-gradient(45deg,var(--xmas-rojo) 0 10px,#fff 10px 20px,var(--xmas-verde) 20px 30px,#fff 30px 40px)}
+html:not(.sin-navidad) .card{position:relative}
+html:not(.sin-navidad) .card::after{border-radius:0;z-index:2}
+html:not(.sin-navidad) .plan.hot{border-color:var(--xmas-rojo)}
+html:not(.sin-navidad) .plan.hot::before{content:"🎁 Tu mejor regalo";background:var(--xmas-rojo);z-index:1}
+html:not(.sin-navidad) .plan ul li::before{content:"🎄"}
+.promo-line{background:#fdecef;border:1px dashed var(--xmas-rojo);color:var(--xmas-rojo-2);border-radius:12px;padding:.55rem .8rem;font-size:.9rem;font-weight:600;line-height:1.35}
+.promo-line b{color:var(--xmas-rojo)}
+.badge.xmas{left:auto;right:14px;background:var(--xmas-verde)}
+.sec-head .xmas-sub{margin-top:.6rem;color:var(--xmas-rojo);font-weight:600}
+.xmas-promo p b{color:var(--xmas-oro)}

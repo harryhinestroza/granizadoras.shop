@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Granizza"><title>Granizza</title><defs>
+  <linearGradient id="ga-frio" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#12B5E5"/><stop offset=".55" stop-color="#5B6CFF"/><stop offset="1" stop-color="#E8336B"/>
+  </linearGradient>
+  <linearGradient id="ga-copete" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#12B5E5"/><stop offset="1" stop-color="#E8336B"/>
+  </linearGradient>
+</defs><rect width="512" height="512" rx="120" fill="#0B1F3A"/><path d="M300.1 247.75Q294.4 237.25 283.75 231.7Q273.1 226.15 258.7 226.15Q233.79999999999998 226.15 218.79999999999998 242.5Q203.79999999999998 258.85 203.79999999999998 286.15Q203.79999999999998 315.25 219.54999999999998 331.6Q235.29999999999998 347.95 262.9 347.95Q281.79999999999995 347.95 294.84999999999997 338.35Q307.9 328.75 313.9 310.75H248.79999999999998V272.95H360.4V320.65Q354.7 339.85 341.04999999999995 356.35Q327.4 372.85 306.4 383.05Q285.4 393.25 259.0 393.25Q227.79999999999998 393.25 203.34999999999997 379.6Q178.89999999999998 365.95 165.25 341.65Q151.6 317.35 151.6 286.15Q151.6 254.95000000000002 165.25 230.5Q178.89999999999998 206.05 203.2 192.4Q227.5 178.75 258.7 178.75Q296.5 178.75 322.45 197.05Q348.4 215.35 356.79999999999995 247.75Z" fill="#FFFFFF"/><g transform="translate(287.4 79.5) scale(1.1800)"><path d="M50 4C50 4 16 46 16 72a34 34 0 0 0 68 0C84 46 50 4 50 4z" fill="url(#ga-copete)"/><path d="M34 70c0-10 5-19 11-26" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".85"/><circle cx="34" cy="86" r="5" fill="#fff" opacity=".85"/></g></svg>
